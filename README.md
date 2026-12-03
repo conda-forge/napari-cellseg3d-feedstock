@@ -3,11 +3,11 @@ About napari-cellseg3d-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/napari-cellseg3d-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/AdaptiveMotorControlLab/CellSeg3d
+Home: https://github.com/AdaptiveMotorControlLab/CellSeg3D
 
 Package license: MIT
 
-Summary: plugin for cell segmentation
+Summary: Plugin for cell segmentation in 3D
 
 Current build status
 ====================
